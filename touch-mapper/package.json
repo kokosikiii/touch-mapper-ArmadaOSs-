@@ -1,0 +1,8 @@
+{
+  "name": "touch-mapper",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Standalone touch mapping plugin for ArmadaOS Freedom, extracted from Freedom Control.",
+  "author": "Armada"
+}
