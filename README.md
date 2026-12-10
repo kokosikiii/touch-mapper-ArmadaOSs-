@@ -5,7 +5,7 @@ ArmadaOS Freedom 独立触屏映射插件（Decky Loader）。
 把 ArmadaOS Freedom 的「Freedom Touch」触屏映射拆成独立插件，只保留键盘映射键 + 游戏内编辑，方便单独安装、单独升级（不受 armada-control 更新覆盖）。
 
 > ⚠️ **仅适用于 ArmadaOS Freedom（ARM 安卓平板，如联想 Y700 四代）。**
-> 不适用于标准 Steam Deck / SteamOS：本插件的触摸屏发现、屏幕方向、Steam 库路径、X11 atom 都依赖 ArmadaOS 的 `/usr/libexec/armada-device-env` 与专有环境，在标准 Steam Deck 上会启动失败。**不要往 Steam Deck 安装。**
+> 不适用于标准 Steam Deck / SteamOS：本插件的触摸屏发现、屏幕方向、Steam 库路径、X11 atom 都依赖 ArmadaOS 的 `/usr/libexec/armada/device-env` 与专有环境，在标准 Steam Deck 上会启动失败。**不要往 Steam Deck 安装。**
 
 ## 功能
 
